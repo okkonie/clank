@@ -1,2 +1,2 @@
 #!/usr/bin/env node
-import('../src/index.ts')
+import '../src/index.ts'
